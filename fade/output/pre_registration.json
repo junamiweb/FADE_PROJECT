@@ -527,125 +527,141 @@
         {
           "track_id": "universe_mh48_path_lean3",
           "asset": "btc_1h",
-          "status": "WAITING",
-          "n_available": 482,
-          "n_lockbox": null,
-          "sha256_prefix": null
+          "status": "BURNED",
+          "n_available": 506,
+          "n_lockbox": 506,
+          "sha256_prefix": "085c56e6f1fccb48"
         },
         {
           "track_id": "universe_mh48_path_lean3",
           "asset": "eth_1h",
-          "status": "WAITING",
-          "n_available": 482,
-          "n_lockbox": null,
-          "sha256_prefix": null
+          "status": "BURNED",
+          "n_available": 506,
+          "n_lockbox": 506,
+          "sha256_prefix": "1c75c80c5349f918"
         },
         {
           "track_id": "universe_mh48_path_lean3",
           "asset": "sol_1h",
-          "status": "WAITING",
-          "n_available": 482,
-          "n_lockbox": null,
-          "sha256_prefix": null
+          "status": "BURNED",
+          "n_available": 506,
+          "n_lockbox": 506,
+          "sha256_prefix": "59592cf090ea7eca"
         },
         {
           "track_id": "universe_mh48_path_lean3",
           "asset": "bnb_1h",
-          "status": "WAITING",
-          "n_available": 482,
-          "n_lockbox": null,
-          "sha256_prefix": null
+          "status": "BURNED",
+          "n_available": 506,
+          "n_lockbox": 506,
+          "sha256_prefix": "cadfdef3881c5549"
         },
         {
           "track_id": "universe_mh48_path_lean3",
           "asset": "xrp_1h",
-          "status": "WAITING",
-          "n_available": 482,
-          "n_lockbox": null,
-          "sha256_prefix": null
+          "status": "BURNED",
+          "n_available": 506,
+          "n_lockbox": 506,
+          "sha256_prefix": "6b6651fcac04ce8d"
         },
         {
           "track_id": "universe_mh48_path_lean3",
           "asset": "ada_1h",
-          "status": "WAITING",
-          "n_available": 482,
-          "n_lockbox": null,
-          "sha256_prefix": null
+          "status": "BURNED",
+          "n_available": 506,
+          "n_lockbox": 506,
+          "sha256_prefix": "34da52bbc38cdaa8"
         },
         {
           "track_id": "universe_mh48_path_lean3",
           "asset": "avax_1h",
-          "status": "WAITING",
-          "n_available": 482,
-          "n_lockbox": null,
-          "sha256_prefix": null
+          "status": "BURNED",
+          "n_available": 506,
+          "n_lockbox": 506,
+          "sha256_prefix": "050e63b6f4f4abba"
         },
         {
           "track_id": "universe_mh48_path_lean3",
           "asset": "link_1h",
-          "status": "WAITING",
-          "n_available": 482,
-          "n_lockbox": null,
-          "sha256_prefix": null
+          "status": "BURNED",
+          "n_available": 506,
+          "n_lockbox": 506,
+          "sha256_prefix": "9db44761d0ee402e"
         },
         {
           "track_id": "universe_mh48_path_lean3",
           "asset": "doge_1h",
-          "status": "WAITING",
-          "n_available": 482,
-          "n_lockbox": null,
-          "sha256_prefix": null
+          "status": "BURNED",
+          "n_available": 506,
+          "n_lockbox": 506,
+          "sha256_prefix": "20a91ff827a104c9"
         },
         {
           "track_id": "universe_mh48_path_lean3",
           "asset": "ltc_1h",
-          "status": "WAITING",
-          "n_available": 482,
-          "n_lockbox": null,
-          "sha256_prefix": null
+          "status": "BURNED",
+          "n_available": 506,
+          "n_lockbox": 506,
+          "sha256_prefix": "f3b435d5534d0276"
         },
         {
           "track_id": "universe_mh48_path_lean3",
           "asset": "dot_1h",
-          "status": "WAITING",
-          "n_available": 482,
-          "n_lockbox": null,
-          "sha256_prefix": null
+          "status": "BURNED",
+          "n_available": 506,
+          "n_lockbox": 506,
+          "sha256_prefix": "c1119b9dcaad4334"
         },
         {
           "track_id": "universe_mh48_path_lean3",
           "asset": "near_1h",
-          "status": "WAITING",
-          "n_available": 482,
-          "n_lockbox": null,
-          "sha256_prefix": null
+          "status": "BURNED",
+          "n_available": 506,
+          "n_lockbox": 506,
+          "sha256_prefix": "36e740d7d66acda4"
         },
         {
           "track_id": "universe_mh48_path_lean3",
           "asset": "arb_1h",
-          "status": "WAITING",
-          "n_available": 482,
-          "n_lockbox": null,
-          "sha256_prefix": null
+          "status": "BURNED",
+          "n_available": 506,
+          "n_lockbox": 506,
+          "sha256_prefix": "df9ed1080d25f703"
         },
         {
           "track_id": "universe_mh48_path_lean3",
           "asset": "op_1h",
+          "status": "BURNED",
+          "n_available": 506,
+          "n_lockbox": 506,
+          "sha256_prefix": "f57a897baa4e0430"
+        },
+        {
+          "track_id": "universe_mh48_path_lean3",
+          "asset": "pepe_1h",
+          "status": "BURNED",
+          "n_available": 506,
+          "n_lockbox": 506,
+          "sha256_prefix": "523ad29869518b27"
+        },
+        {
+          "track_id": "universe_mh48_path_lean3",
+          "asset": "spy_1h",
           "status": "WAITING",
-          "n_available": 482,
+          "n_available": 0,
           "n_lockbox": null,
           "sha256_prefix": null
         },
         {
           "track_id": "universe_mh48_path_lean3",
-          "asset": "pepe_1h",
+          "asset": "aapl_1h",
           "status": "WAITING",
-          "n_available": 482,
+          "n_available": 0,
           "n_lockbox": null,
           "sha256_prefix": null
         }
       ],
-      "updated_utc": "2026-12-03T00:06:59.239067+00:00"
+      "updated_utc": "2026-12-04T00:57:28.592342+00:00"
     }
   },
   "candidates": [

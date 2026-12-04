@@ -1,105 +1,27 @@
 {
-  "generated_utc": "2026-12-03T00:06:59.241041+00:00",
+  "generated_utc": "2026-12-04T00:57:28.593808+00:00",
   "track_id": "universe_mh48_path_lean3",
   "autonomous": true,
   "universe_n": 17,
   "refresh_ok": 17,
   "refresh_fail": 0,
-  "seals_waiting": 15,
+  "seals_waiting": 2,
   "seals_sealed": 0,
-  "seals_burned": 63,
+  "seals_burned": 78,
   "contract_passes": 0,
   "pass_assets": [],
   "waiting": [
     {
-      "asset": "btc_1h",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "blind_after_utc": "2026-11-12 22:09:34.349642+00:00"
+      "asset": "spy_1h",
+      "n_available": 0,
+      "bars_still_needed": 300,
+      "blind_after_utc": "2026-12-04 00:57:28.580282+00:00"
     },
     {
-      "asset": "eth_1h",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "blind_after_utc": "2026-11-12 22:09:34.384516+00:00"
-    },
-    {
-      "asset": "sol_1h",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "blind_after_utc": "2026-11-12 22:09:34.413703+00:00"
-    },
-    {
-      "asset": "bnb_1h",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "blind_after_utc": "2026-11-12 22:09:34.455178+00:00"
-    },
-    {
-      "asset": "xrp_1h",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "blind_after_utc": "2026-11-12 22:09:34.490040+00:00"
-    },
-    {
-      "asset": "ada_1h",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "blind_after_utc": "2026-11-12 22:09:34.523526+00:00"
-    },
-    {
-      "asset": "avax_1h",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "blind_after_utc": "2026-11-12 22:09:34.552402+00:00"
-    },
-    {
-      "asset": "link_1h",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "blind_after_utc": "2026-11-12 22:09:34.584958+00:00"
-    },
-    {
-      "asset": "doge_1h",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "blind_after_utc": "2026-11-12 22:09:34.619824+00:00"
-    },
-    {
-      "asset": "ltc_1h",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "blind_after_utc": "2026-11-12 22:09:34.672336+00:00"
-    },
-    {
-      "asset": "dot_1h",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "blind_after_utc": "2026-11-12 22:09:34.698299+00:00"
-    },
-    {
-      "asset": "near_1h",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "blind_after_utc": "2026-11-12 22:09:34.725990+00:00"
-    },
-    {
-      "asset": "arb_1h",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "blind_after_utc": "2026-11-12 22:09:34.745815+00:00"
-    },
-    {
-      "asset": "op_1h",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "blind_after_utc": "2026-11-12 22:09:34.765710+00:00"
-    },
-    {
-      "asset": "pepe_1h",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "blind_after_utc": "2026-11-12 22:09:34.783539+00:00"
+      "asset": "aapl_1h",
+      "n_available": 0,
+      "bars_still_needed": 300,
+      "blind_after_utc": "2026-12-04 00:57:28.590057+00:00"
     }
   ],
   "burned_summary": [
@@ -543,139 +465,322 @@
       "strategy_total_return": -0.0304,
       "buy_hold_total_return": -0.0352,
       "n_changes": 1
+    },
+    {
+      "asset": "btc_1h",
+      "success_contract_pass": false,
+      "strategy_total_return": 0.1061,
+      "buy_hold_total_return": -0.1367,
+      "n_changes": 5
+    },
+    {
+      "asset": "eth_1h",
+      "success_contract_pass": false,
+      "strategy_total_return": 0.0432,
+      "buy_hold_total_return": -0.0535,
+      "n_changes": 4
+    },
+    {
+      "asset": "sol_1h",
+      "success_contract_pass": false,
+      "strategy_total_return": -0.0098,
+      "buy_hold_total_return": 0.0131,
+      "n_changes": 6
+    },
+    {
+      "asset": "bnb_1h",
+      "success_contract_pass": false,
+      "strategy_total_return": -0.0642,
+      "buy_hold_total_return": -0.1854,
+      "n_changes": 6
+    },
+    {
+      "asset": "xrp_1h",
+      "success_contract_pass": false,
+      "strategy_total_return": 0.1575,
+      "buy_hold_total_return": -0.0426,
+      "n_changes": 5
+    },
+    {
+      "asset": "ada_1h",
+      "success_contract_pass": false,
+      "strategy_total_return": 0.1635,
+      "buy_hold_total_return": 0.0855,
+      "n_changes": 6
+    },
+    {
+      "asset": "avax_1h",
+      "success_contract_pass": false,
+      "strategy_total_return": 0.0244,
+      "buy_hold_total_return": -0.0367,
+      "n_changes": 5
+    },
+    {
+      "asset": "link_1h",
+      "success_contract_pass": false,
+      "strategy_total_return": -0.0057,
+      "buy_hold_total_return": -0.0194,
+      "n_changes": 5
+    },
+    {
+      "asset": "doge_1h",
+      "success_contract_pass": false,
+      "strategy_total_return": 0.0604,
+      "buy_hold_total_return": 0.1726,
+      "n_changes": 4
+    },
+    {
+      "asset": "ltc_1h",
+      "success_contract_pass": false,
+      "strategy_total_return": 0.1058,
+      "buy_hold_total_return": -0.0333,
+      "n_changes": 6
+    },
+    {
+      "asset": "dot_1h",
+      "success_contract_pass": false,
+      "strategy_total_return": -0.0383,
+      "buy_hold_total_return": -0.0154,
+      "n_changes": 5
+    },
+    {
+      "asset": "near_1h",
+      "success_contract_pass": false,
+      "strategy_total_return": -0.1894,
+      "buy_hold_total_return": 0.2579,
+      "n_changes": 5
+    },
+    {
+      "asset": "arb_1h",
+      "success_contract_pass": false,
+      "strategy_total_return": -0.0306,
+      "buy_hold_total_return": -0.05,
+      "n_changes": 6
+    },
+    {
+      "asset": "op_1h",
+      "success_contract_pass": false,
+      "strategy_total_return": -0.0877,
+      "buy_hold_total_return": -0.2312,
+      "n_changes": 4
+    },
+    {
+      "asset": "pepe_1h",
+      "success_contract_pass": false,
+      "strategy_total_return": 0.2028,
+      "buy_hold_total_return": -0.0706,
+      "n_changes": 7
     }
   ],
   "last_events": [
     {
       "asset": "btc",
-      "seal_status": "WAITING",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "n_lockbox": null
+      "seal_status": "SEALED",
+      "n_available": null,
+      "bars_still_needed": null,
+      "n_lockbox": 506,
+      "reveal": {
+        "status": "BURNED",
+        "pass": false,
+        "ret": 0.1061,
+        "bh": -0.1367
+      }
     },
     {
       "asset": "eth",
-      "seal_status": "WAITING",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "n_lockbox": null
+      "seal_status": "SEALED",
+      "n_available": null,
+      "bars_still_needed": null,
+      "n_lockbox": 506,
+      "reveal": {
+        "status": "BURNED",
+        "pass": false,
+        "ret": 0.0432,
+        "bh": -0.0535
+      }
     },
     {
       "asset": "sol",
-      "seal_status": "WAITING",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "n_lockbox": null
+      "seal_status": "SEALED",
+      "n_available": null,
+      "bars_still_needed": null,
+      "n_lockbox": 506,
+      "reveal": {
+        "status": "BURNED",
+        "pass": false,
+        "ret": -0.0098,
+        "bh": 0.0131
+      }
     },
     {
       "asset": "bnb",
-      "seal_status": "WAITING",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "n_lockbox": null
+      "seal_status": "SEALED",
+      "n_available": null,
+      "bars_still_needed": null,
+      "n_lockbox": 506,
+      "reveal": {
+        "status": "BURNED",
+        "pass": false,
+        "ret": -0.0642,
+        "bh": -0.1854
+      }
     },
     {
       "asset": "xrp",
-      "seal_status": "WAITING",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "n_lockbox": null
+      "seal_status": "SEALED",
+      "n_available": null,
+      "bars_still_needed": null,
+      "n_lockbox": 506,
+      "reveal": {
+        "status": "BURNED",
+        "pass": false,
+        "ret": 0.1575,
+        "bh": -0.0426
+      }
     },
     {
       "asset": "ada",
-      "seal_status": "WAITING",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "n_lockbox": null
+      "seal_status": "SEALED",
+      "n_available": null,
+      "bars_still_needed": null,
+      "n_lockbox": 506,
+      "reveal": {
+        "status": "BURNED",
+        "pass": false,
+        "ret": 0.1635,
+        "bh": 0.0855
+      }
     },
     {
       "asset": "avax",
-      "seal_status": "WAITING",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "n_lockbox": null
+      "seal_status": "SEALED",
+      "n_available": null,
+      "bars_still_needed": null,
+      "n_lockbox": 506,
+      "reveal": {
+        "status": "BURNED",
+        "pass": false,
+        "ret": 0.0244,
+        "bh": -0.0367
+      }
     },
     {
       "asset": "link",
-      "seal_status": "WAITING",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "n_lockbox": null
+      "seal_status": "SEALED",
+      "n_available": null,
+      "bars_still_needed": null,
+      "n_lockbox": 506,
+      "reveal": {
+        "status": "BURNED",
+        "pass": false,
+        "ret": -0.0057,
+        "bh": -0.0194
+      }
     },
     {
       "asset": "doge",
-      "seal_status": "WAITING",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "n_lockbox": null
+      "seal_status": "SEALED",
+      "n_available": null,
+      "bars_still_needed": null,
+      "n_lockbox": 506,
+      "reveal": {
+        "status": "BURNED",
+        "pass": false,
+        "ret": 0.0604,
+        "bh": 0.1726
+      }
     },
     {
       "asset": "ltc",
-      "seal_status": "WAITING",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "n_lockbox": null
+      "seal_status": "SEALED",
+      "n_available": null,
+      "bars_still_needed": null,
+      "n_lockbox": 506,
+      "reveal": {
+        "status": "BURNED",
+        "pass": false,
+        "ret": 0.1058,
+        "bh": -0.0333
+      }
     },
     {
       "asset": "dot",
-      "seal_status": "WAITING",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "n_lockbox": null
+      "seal_status": "SEALED",
+      "n_available": null,
+      "bars_still_needed": null,
+      "n_lockbox": 506,
+      "reveal": {
+        "status": "BURNED",
+        "pass": false,
+        "ret": -0.0383,
+        "bh": -0.0154
+      }
     },
     {
       "asset": "near",
-      "seal_status": "WAITING",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "n_lockbox": null
+      "seal_status": "SEALED",
+      "n_available": null,
+      "bars_still_needed": null,
+      "n_lockbox": 506,
+      "reveal": {
+        "status": "BURNED",
+        "pass": false,
+        "ret": -0.1894,
+        "bh": 0.2579
+      }
     },
     {
       "asset": "arb",
-      "seal_status": "WAITING",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "n_lockbox": null
+      "seal_status": "SEALED",
+      "n_available": null,
+      "bars_still_needed": null,
+      "n_lockbox": 506,
+      "reveal": {
+        "status": "BURNED",
+        "pass": false,
+        "ret": -0.0306,
+        "bh": -0.05
+      }
     },
     {
       "asset": "op",
-      "seal_status": "WAITING",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "n_lockbox": null
+      "seal_status": "SEALED",
+      "n_available": null,
+      "bars_still_needed": null,
+      "n_lockbox": 506,
+      "reveal": {
+        "status": "BURNED",
+        "pass": false,
+        "ret": -0.0877,
+        "bh": -0.2312
+      }
     },
     {
       "asset": "pepe",
-      "seal_status": "WAITING",
-      "n_available": 482,
-      "bars_still_needed": 18,
-      "n_lockbox": null
+      "seal_status": "SEALED",
+      "n_available": null,
+      "bars_still_needed": null,
+      "n_lockbox": 506,
+      "reveal": {
+        "status": "BURNED",
+        "pass": false,
+        "ret": 0.2028,
+        "bh": -0.0706
+      }
     },
     {
       "asset": "spy",
-      "seal_status": "SEALED",
-      "n_available": null,
-      "bars_still_needed": null,
-      "n_lockbox": 305,
-      "reveal": {
-        "status": "BURNED",
-        "pass": false,
-        "ret": 0.0007,
-        "bh": 0.0012
-      }
+      "seal_status": "WAITING",
+      "n_available": 0,
+      "bars_still_needed": 300,
+      "n_lockbox": null
     },
     {
       "asset": "aapl",
-      "seal_status": "SEALED",
-      "n_available": null,
-      "bars_still_needed": null,
-      "n_lockbox": 305,
-      "reveal": {
-        "status": "BURNED",
-        "pass": false,
-        "ret": 0.0054,
-        "bh": 0.0059
-      }
+      "seal_status": "WAITING",
+      "n_available": 0,
+      "bars_still_needed": 300,
+      "n_lockbox": null
     }
   ],
   "north_star_he": "\u05d0\u05d5\u05d8\u05d5\u05e0\u05d5\u05de\u05d9 \u05de\u05dc\u05d0: \u05d9\u05d9\u05d1\u05d5\u05d0 \u2192 \u05d7\u05dc\u05d5\u05df \u05e2\u05d9\u05d5\u05d5\u05e8 \u2192 \u05d7\u05ea\u05d9\u05de\u05d4 \u2192 \u05d1\u05d3\u05d9\u05e7\u05d4 \u05d7\u05d3-\u05e4\u05e2\u05de\u05d9\u05ea \u05e2\u05dc \u05e7\u05e8\u05d9\u05e4\u05d8\u05d5+\u05de\u05e0\u05d9\u05d5\u05ea. \u05d4\u05e6\u05dc\u05d7\u05d4 \u05e8\u05e7 \u05dc\u05e4\u05d9 \u05d7\u05d5\u05d6\u05d4 PnL \u05e0\u05d8\u05d5."

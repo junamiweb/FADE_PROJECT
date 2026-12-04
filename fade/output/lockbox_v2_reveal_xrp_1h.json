@@ -5,29 +5,29 @@
   "seal": {
     "asset": "xrp_1h",
     "n_lockbox": 506,
-    "lockbox_start": "2026-10-22 14:00:00+00:00",
-    "lockbox_end": "2026-11-12 15:00:00+00:00",
-    "sha256": "497d7b2f669687d13c434de77eee664fed18415325a052aceb801e3fd9e6aa44"
+    "lockbox_start": "2026-11-12 23:00:00+00:00",
+    "lockbox_end": "2026-12-04 00:00:00+00:00",
+    "sha256": "6b6651fcac04ce8dea3cde2ccd8d553b60853e6c3725483388ccb702e3b05c75"
   },
   "result": {
     "status": "ok",
-    "n_rules": 13,
-    "n_scored": 156,
+    "n_rules": 14,
+    "n_scored": 224,
     "min_hold": 48,
     "fee_bps_per_side": 5.0,
     "strategy": {
-      "total_return": -0.0451,
-      "annual_return": -0.9252,
-      "sharpe": -3.543,
-      "max_drawdown": -0.1193,
-      "n_changes": 4,
-      "cost_drag": 0.0035
+      "total_return": 0.1575,
+      "annual_return": 303.9096,
+      "sharpe": 7.356,
+      "max_drawdown": -0.0653,
+      "n_changes": 5,
+      "cost_drag": 0.0045
     },
     "buy_and_hold": {
-      "total_return": -0.1,
-      "annual_return": -0.9973,
-      "sharpe": -8.569,
-      "max_drawdown": -0.1247
+      "total_return": -0.0426,
+      "annual_return": -0.8175,
+      "sharpe": -1.645,
+      "max_drawdown": -0.1076
     },
     "success_contract_pass": false
   },
