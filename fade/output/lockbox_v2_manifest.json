@@ -2927,11 +2927,11 @@
       },
       "created_at_utc": "2026-12-04T00:57:28.580329+00:00",
       "note_he": "\u05d7\u05dc\u05d5\u05df \u05e2\u05d9\u05d5\u05d5\u05e8 \u05de\u05ea\u05d7\u05d9\u05dc \u05d0\u05d7\u05e8\u05d9 blind_after \u2014 \u05d1\u05dc\u05d9 PnL \u05e2\u05d3 reveal",
-      "n_available": 42,
+      "n_available": 49,
       "available_start": "2026-12-04 14:30:00+00:00",
-      "available_end": "2026-12-11 20:30:00+00:00",
-      "last_seal_check_utc": "2026-12-14T13:12:24.316938+00:00",
-      "bars_still_needed": 258
+      "available_end": "2026-12-14 20:30:00+00:00",
+      "last_seal_check_utc": "2026-12-15T11:17:23.464482+00:00",
+      "bars_still_needed": 251
     },
     {
       "track_id": "universe_mh48_path_lean3",
@@ -2950,11 +2950,11 @@
       },
       "created_at_utc": "2026-12-04T00:57:28.590093+00:00",
       "note_he": "\u05d7\u05dc\u05d5\u05df \u05e2\u05d9\u05d5\u05d5\u05e8 \u05de\u05ea\u05d7\u05d9\u05dc \u05d0\u05d7\u05e8\u05d9 blind_after \u2014 \u05d1\u05dc\u05d9 PnL \u05e2\u05d3 reveal",
-      "n_available": 42,
+      "n_available": 49,
       "available_start": "2026-12-04 14:30:00+00:00",
-      "available_end": "2026-12-11 20:30:00+00:00",
-      "last_seal_check_utc": "2026-12-14T13:12:24.329860+00:00",
-      "bars_still_needed": 258
+      "available_end": "2026-12-14 20:30:00+00:00",
+      "last_seal_check_utc": "2026-12-15T11:17:23.474468+00:00",
+      "bars_still_needed": 251
     },
     {
       "track_id": "universe_mh48_path_lean3",
@@ -2973,11 +2973,11 @@
       },
       "created_at_utc": "2026-12-04T13:34:58.993394+00:00",
       "note_he": "\u05d7\u05dc\u05d5\u05df \u05e2\u05d9\u05d5\u05d5\u05e8 \u05de\u05ea\u05d7\u05d9\u05dc \u05d0\u05d7\u05e8\u05d9 blind_after \u2014 \u05d1\u05dc\u05d9 PnL \u05e2\u05d3 reveal",
-      "n_available": 240,
+      "n_available": 262,
       "available_start": "2026-12-04 14:00:00+00:00",
-      "available_end": "2026-12-14 13:00:00+00:00",
-      "last_seal_check_utc": "2026-12-14T13:12:23.650144+00:00",
-      "bars_still_needed": 260
+      "available_end": "2026-12-15 11:00:00+00:00",
+      "last_seal_check_utc": "2026-12-15T11:17:22.946720+00:00",
+      "bars_still_needed": 238
     },
     {
       "track_id": "universe_mh48_path_lean3",
@@ -2996,11 +2996,11 @@
       },
       "created_at_utc": "2026-12-04T13:34:59.046184+00:00",
       "note_he": "\u05d7\u05dc\u05d5\u05df \u05e2\u05d9\u05d5\u05d5\u05e8 \u05de\u05ea\u05d7\u05d9\u05dc \u05d0\u05d7\u05e8\u05d9 blind_after \u2014 \u05d1\u05dc\u05d9 PnL \u05e2\u05d3 reveal",
-      "n_available": 240,
+      "n_available": 262,
       "available_start": "2026-12-04 14:00:00+00:00",
-      "available_end": "2026-12-14 13:00:00+00:00",
-      "last_seal_check_utc": "2026-12-14T13:12:23.705258+00:00",
-      "bars_still_needed": 260
+      "available_end": "2026-12-15 11:00:00+00:00",
+      "last_seal_check_utc": "2026-12-15T11:17:22.987512+00:00",
+      "bars_still_needed": 238
     },
     {
       "track_id": "universe_mh48_path_lean3",
@@ -3019,11 +3019,11 @@
       },
       "created_at_utc": "2026-12-04T13:34:59.089315+00:00",
       "note_he": "\u05d7\u05dc\u05d5\u05df \u05e2\u05d9\u05d5\u05d5\u05e8 \u05de\u05ea\u05d7\u05d9\u05dc \u05d0\u05d7\u05e8\u05d9 blind_after \u2014 \u05d1\u05dc\u05d9 PnL \u05e2\u05d3 reveal",
-      "n_available": 240,
+      "n_available": 262,
       "available_start": "2026-12-04 14:00:00+00:00",
-      "available_end": "2026-12-14 13:00:00+00:00",
-      "last_seal_check_utc": "2026-12-14T13:12:23.747544+00:00",
-      "bars_still_needed": 260
+      "available_end": "2026-12-15 11:00:00+00:00",
+      "last_seal_check_utc": "2026-12-15T11:17:23.022071+00:00",
+      "bars_still_needed": 238
     },
     {
       "track_id": "universe_mh48_path_lean3",
@@ -3042,11 +3042,11 @@
       },
       "created_at_utc": "2026-12-04T13:34:59.147209+00:00",
       "note_he": "\u05d7\u05dc\u05d5\u05df \u05e2\u05d9\u05d5\u05d5\u05e8 \u05de\u05ea\u05d7\u05d9\u05dc \u05d0\u05d7\u05e8\u05d9 blind_after \u2014 \u05d1\u05dc\u05d9 PnL \u05e2\u05d3 reveal",
-      "n_available": 240,
+      "n_available": 262,
       "available_start": "2026-12-04 14:00:00+00:00",
-      "available_end": "2026-12-14 13:00:00+00:00",
-      "last_seal_check_utc": "2026-12-14T13:12:23.802620+00:00",
-      "bars_still_needed": 260
+      "available_end": "2026-12-15 11:00:00+00:00",
+      "last_seal_check_utc": "2026-12-15T11:17:23.067389+00:00",
+      "bars_still_needed": 238
     },
     {
       "track_id": "universe_mh48_path_lean3",
@@ -3065,11 +3065,11 @@
       },
       "created_at_utc": "2026-12-04T13:34:59.198934+00:00",
       "note_he": "\u05d7\u05dc\u05d5\u05df \u05e2\u05d9\u05d5\u05d5\u05e8 \u05de\u05ea\u05d7\u05d9\u05dc \u05d0\u05d7\u05e8\u05d9 blind_after \u2014 \u05d1\u05dc\u05d9 PnL \u05e2\u05d3 reveal",
-      "n_available": 240,
+      "n_available": 262,
       "available_start": "2026-12-04 14:00:00+00:00",
-      "available_end": "2026-12-14 13:00:00+00:00",
-      "last_seal_check_utc": "2026-12-14T13:12:23.855654+00:00",
-      "bars_still_needed": 260
+      "available_end": "2026-12-15 11:00:00+00:00",
+      "last_seal_check_utc": "2026-12-15T11:17:23.112548+00:00",
+      "bars_still_needed": 238
     },
     {
       "track_id": "universe_mh48_path_lean3",
@@ -3088,11 +3088,11 @@
       },
       "created_at_utc": "2026-12-04T13:34:59.250590+00:00",
       "note_he": "\u05d7\u05dc\u05d5\u05df \u05e2\u05d9\u05d5\u05d5\u05e8 \u05de\u05ea\u05d7\u05d9\u05dc \u05d0\u05d7\u05e8\u05d9 blind_after \u2014 \u05d1\u05dc\u05d9 PnL \u05e2\u05d3 reveal",
-      "n_available": 240,
+      "n_available": 262,
       "available_start": "2026-12-04 14:00:00+00:00",
-      "available_end": "2026-12-14 13:00:00+00:00",
-      "last_seal_check_utc": "2026-12-14T13:12:23.911670+00:00",
-      "bars_still_needed": 260
+      "available_end": "2026-12-15 11:00:00+00:00",
+      "last_seal_check_utc": "2026-12-15T11:17:23.156907+00:00",
+      "bars_still_needed": 238
     },
     {
       "track_id": "universe_mh48_path_lean3",
@@ -3111,11 +3111,11 @@
       },
       "created_at_utc": "2026-12-04T13:34:59.288490+00:00",
       "note_he": "\u05d7\u05dc\u05d5\u05df \u05e2\u05d9\u05d5\u05d5\u05e8 \u05de\u05ea\u05d7\u05d9\u05dc \u05d0\u05d7\u05e8\u05d9 blind_after \u2014 \u05d1\u05dc\u05d9 PnL \u05e2\u05d3 reveal",
-      "n_available": 240,
+      "n_available": 262,
       "available_start": "2026-12-04 14:00:00+00:00",
-      "available_end": "2026-12-14 13:00:00+00:00",
-      "last_seal_check_utc": "2026-12-14T13:12:23.951453+00:00",
-      "bars_still_needed": 260
+      "available_end": "2026-12-15 11:00:00+00:00",
+      "last_seal_check_utc": "2026-12-15T11:17:23.192945+00:00",
+      "bars_still_needed": 238
     },
     {
       "track_id": "universe_mh48_path_lean3",
@@ -3134,11 +3134,11 @@
       },
       "created_at_utc": "2026-12-04T13:34:59.334665+00:00",
       "note_he": "\u05d7\u05dc\u05d5\u05df \u05e2\u05d9\u05d5\u05d5\u05e8 \u05de\u05ea\u05d7\u05d9\u05dc \u05d0\u05d7\u05e8\u05d9 blind_after \u2014 \u05d1\u05dc\u05d9 PnL \u05e2\u05d3 reveal",
-      "n_available": 240,
+      "n_available": 262,
       "available_start": "2026-12-04 14:00:00+00:00",
-      "available_end": "2026-12-14 13:00:00+00:00",
-      "last_seal_check_utc": "2026-12-14T13:12:24.007930+00:00",
-      "bars_still_needed": 260
+      "available_end": "2026-12-15 11:00:00+00:00",
+      "last_seal_check_utc": "2026-12-15T11:17:23.231860+00:00",
+      "bars_still_needed": 238
     },
     {
       "track_id": "universe_mh48_path_lean3",
@@ -3157,11 +3157,11 @@
       },
       "created_at_utc": "2026-12-04T13:34:59.380712+00:00",
       "note_he": "\u05d7\u05dc\u05d5\u05df \u05e2\u05d9\u05d5\u05d5\u05e8 \u05de\u05ea\u05d7\u05d9\u05dc \u05d0\u05d7\u05e8\u05d9 blind_after \u2014 \u05d1\u05dc\u05d9 PnL \u05e2\u05d3 reveal",
-      "n_available": 240,
+      "n_available": 262,
       "available_start": "2026-12-04 14:00:00+00:00",
-      "available_end": "2026-12-14 13:00:00+00:00",
-      "last_seal_check_utc": "2026-12-14T13:12:24.057539+00:00",
-      "bars_still_needed": 260
+      "available_end": "2026-12-15 11:00:00+00:00",
+      "last_seal_check_utc": "2026-12-15T11:17:23.271200+00:00",
+      "bars_still_needed": 238
     },
     {
       "track_id": "universe_mh48_path_lean3",
@@ -3180,11 +3180,11 @@
       },
       "created_at_utc": "2026-12-04T13:34:59.440284+00:00",
       "note_he": "\u05d7\u05dc\u05d5\u05df \u05e2\u05d9\u05d5\u05d5\u05e8 \u05de\u05ea\u05d7\u05d9\u05dc \u05d0\u05d7\u05e8\u05d9 blind_after \u2014 \u05d1\u05dc\u05d9 PnL \u05e2\u05d3 reveal",
-      "n_available": 240,
+      "n_available": 262,
       "available_start": "2026-12-04 14:00:00+00:00",
-      "available_end": "2026-12-14 13:00:00+00:00",
-      "last_seal_check_utc": "2026-12-14T13:12:24.118868+00:00",
-      "bars_still_needed": 260
+      "available_end": "2026-12-15 11:00:00+00:00",
+      "last_seal_check_utc": "2026-12-15T11:17:23.316102+00:00",
+      "bars_still_needed": 238
     },
     {
       "track_id": "universe_mh48_path_lean3",
@@ -3203,11 +3203,11 @@
       },
       "created_at_utc": "2026-12-04T13:34:59.479642+00:00",
       "note_he": "\u05d7\u05dc\u05d5\u05df \u05e2\u05d9\u05d5\u05d5\u05e8 \u05de\u05ea\u05d7\u05d9\u05dc \u05d0\u05d7\u05e8\u05d9 blind_after \u2014 \u05d1\u05dc\u05d9 PnL \u05e2\u05d3 reveal",
-      "n_available": 240,
+      "n_available": 262,
       "available_start": "2026-12-04 14:00:00+00:00",
-      "available_end": "2026-12-14 13:00:00+00:00",
-      "last_seal_check_utc": "2026-12-14T13:12:24.176589+00:00",
-      "bars_still_needed": 260
+      "available_end": "2026-12-15 11:00:00+00:00",
+      "last_seal_check_utc": "2026-12-15T11:17:23.348031+00:00",
+      "bars_still_needed": 238
     },
     {
       "track_id": "universe_mh48_path_lean3",
@@ -3226,11 +3226,11 @@
       },
       "created_at_utc": "2026-12-04T13:34:59.518714+00:00",
       "note_he": "\u05d7\u05dc\u05d5\u05df \u05e2\u05d9\u05d5\u05d5\u05e8 \u05de\u05ea\u05d7\u05d9\u05dc \u05d0\u05d7\u05e8\u05d9 blind_after \u2014 \u05d1\u05dc\u05d9 PnL \u05e2\u05d3 reveal",
-      "n_available": 240,
+      "n_available": 262,
       "available_start": "2026-12-04 14:00:00+00:00",
-      "available_end": "2026-12-14 13:00:00+00:00",
-      "last_seal_check_utc": "2026-12-14T13:12:24.219674+00:00",
-      "bars_still_needed": 260
+      "available_end": "2026-12-15 11:00:00+00:00",
+      "last_seal_check_utc": "2026-12-15T11:17:23.380758+00:00",
+      "bars_still_needed": 238
     },
     {
       "track_id": "universe_mh48_path_lean3",
@@ -3249,11 +3249,11 @@
       },
       "created_at_utc": "2026-12-04T13:34:59.544659+00:00",
       "note_he": "\u05d7\u05dc\u05d5\u05df \u05e2\u05d9\u05d5\u05d5\u05e8 \u05de\u05ea\u05d7\u05d9\u05dc \u05d0\u05d7\u05e8\u05d9 blind_after \u2014 \u05d1\u05dc\u05d9 PnL \u05e2\u05d3 reveal",
-      "n_available": 240,
+      "n_available": 262,
       "available_start": "2026-12-04 14:00:00+00:00",
-      "available_end": "2026-12-14 13:00:00+00:00",
-      "last_seal_check_utc": "2026-12-14T13:12:24.245858+00:00",
-      "bars_still_needed": 260
+      "available_end": "2026-12-15 11:00:00+00:00",
+      "last_seal_check_utc": "2026-12-15T11:17:23.405579+00:00",
+      "bars_still_needed": 238
     },
     {
       "track_id": "universe_mh48_path_lean3",
@@ -3272,11 +3272,11 @@
       },
       "created_at_utc": "2026-12-04T13:34:59.572842+00:00",
       "note_he": "\u05d7\u05dc\u05d5\u05df \u05e2\u05d9\u05d5\u05d5\u05e8 \u05de\u05ea\u05d7\u05d9\u05dc \u05d0\u05d7\u05e8\u05d9 blind_after \u2014 \u05d1\u05dc\u05d9 PnL \u05e2\u05d3 reveal",
-      "n_available": 240,
+      "n_available": 262,
       "available_start": "2026-12-04 14:00:00+00:00",
-      "available_end": "2026-12-14 13:00:00+00:00",
-      "last_seal_check_utc": "2026-12-14T13:12:24.275363+00:00",
-      "bars_still_needed": 260
+      "available_end": "2026-12-15 11:00:00+00:00",
+      "last_seal_check_utc": "2026-12-15T11:17:23.430550+00:00",
+      "bars_still_needed": 238
     },
     {
       "track_id": "universe_mh48_path_lean3",
@@ -3295,11 +3295,11 @@
       },
       "created_at_utc": "2026-12-04T13:34:59.598460+00:00",
       "note_he": "\u05d7\u05dc\u05d5\u05df \u05e2\u05d9\u05d5\u05d5\u05e8 \u05de\u05ea\u05d7\u05d9\u05dc \u05d0\u05d7\u05e8\u05d9 blind_after \u2014 \u05d1\u05dc\u05d9 PnL \u05e2\u05d3 reveal",
-      "n_available": 240,
+      "n_available": 262,
       "available_start": "2026-12-04 14:00:00+00:00",
-      "available_end": "2026-12-14 13:00:00+00:00",
-      "last_seal_check_utc": "2026-12-14T13:12:24.303994+00:00",
-      "bars_still_needed": 260
+      "available_end": "2026-12-15 11:00:00+00:00",
+      "last_seal_check_utc": "2026-12-15T11:17:23.454791+00:00",
+      "bars_still_needed": 238
     }
   ]
 }
