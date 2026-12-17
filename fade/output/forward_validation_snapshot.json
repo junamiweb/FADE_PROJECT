@@ -1,15 +1,15 @@
 {
-  "snapshot_utc": "2026-12-17T12:42:04.979524+00:00",
+  "snapshot_utc": "2026-12-17T18:17:54.276296+00:00",
   "phase2_track_a": {
     "track_id": "A",
     "study_id": "phase2_a_sparse_product_v1",
-    "sparse_primary_logged": 840,
-    "sparse_scored": 73,
-    "overall_hit": 0.6712,
-    "recent_hit": 0.6667,
+    "sparse_primary_logged": 842,
+    "sparse_scored": 74,
+    "overall_hit": 0.6622,
+    "recent_hit": 0.6333,
     "target_hit": 0.58,
     "target_min_signals": 500,
-    "progress": "73/500 scored signals",
+    "progress": "74/500 scored signals",
     "status": "collecting",
     "note": "forward live truth \u2014 holdout replay is exploratory only"
   },
@@ -43,19 +43,19 @@
     "track_id": "E",
     "study_id": "phase2_e_decay_meter_v1",
     "status": "waiting_data",
-    "forward_scored": 73,
+    "forward_scored": 74,
     "min_for_90d_proxy": 90,
     "note": "decay meter activates when PRIMARY ledger has ~90d of scored sparse signals"
   },
   "primary_report": {
     "ledger": "/home/runner/work/FADE_PROJECT/FADE_PROJECT/fade/output/primary_outcomes.jsonl",
     "track_id": null,
-    "total_logged": 840,
-    "total_scored": 73,
-    "pending": 1,
-    "overall_hit_rate": 0.6712,
+    "total_logged": 842,
+    "total_scored": 74,
+    "pending": 0,
+    "overall_hit_rate": 0.6622,
     "recent_n": 30,
-    "recent_hit_rate": 0.6667,
+    "recent_hit_rate": 0.6333,
     "by_asset": {
       "btc_1h": {
         "n": 33,
@@ -64,18 +64,18 @@
         "misses": 13
       },
       "eth_1h": {
-        "n": 40,
-        "hit_rate": 0.725,
+        "n": 41,
+        "hit_rate": 0.7073,
         "hits": 29,
-        "misses": 11
+        "misses": 12
       }
     },
     "by_source": {
       "conviction": {
-        "n": 72,
-        "hit_rate": 0.6667,
+        "n": 73,
+        "hit_rate": 0.6575,
         "hits": 48,
-        "misses": 24
+        "misses": 25
       },
       "frequent": {
         "n": 1,
@@ -85,15 +85,6 @@
       }
     },
     "last_5": [
-      {
-        "asset": "btc_1h",
-        "bar_ts": "2026-12-06 03:00:00+00:00",
-        "direction": "DOWN",
-        "source": "conviction",
-        "track_id": null,
-        "outcome": "miss",
-        "forward_return_pct": 0.792
-      },
       {
         "asset": "eth_1h",
         "bar_ts": "2026-12-06 03:00:00+00:00",
@@ -129,13 +120,22 @@
         "track_id": null,
         "outcome": "hit",
         "forward_return_pct": 0.5102
+      },
+      {
+        "asset": "eth_1h",
+        "bar_ts": "2026-12-17 12:00:00+00:00",
+        "direction": "DOWN",
+        "source": "conviction",
+        "track_id": null,
+        "outcome": "miss",
+        "forward_return_pct": 0.4177
       }
     ]
   },
   "eth_candidate_report": {
     "ledger": "fade/output/eth_candidate_outcomes.jsonl",
     "track_id": "eth_low_vr_minhold12",
-    "total_logged": 421,
+    "total_logged": 422,
     "pre_fix_next_bar_only": {
       "n": 1,
       "note": "pre-fix, next-bar metric only \u2014 excluded from n=100 hold-cycle criterion",
@@ -207,7 +207,7 @@
   "ultra_report": {
     "ledger": "fade/output/ultra_primary_outcomes.jsonl",
     "track_id": "ultra_cross_elite_v1",
-    "total_logged": 284,
+    "total_logged": 285,
     "total_scored": 0,
     "pending": 0,
     "overall_hit_rate": null,
