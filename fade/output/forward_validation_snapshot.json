@@ -1,9 +1,9 @@
 {
-  "snapshot_utc": "2026-12-25T19:41:48.584984+00:00",
+  "snapshot_utc": "2026-12-25T23:50:23.314743+00:00",
   "phase2_track_a": {
     "track_id": "A",
     "study_id": "phase2_a_sparse_product_v1",
-    "sparse_primary_logged": 910,
+    "sparse_primary_logged": 912,
     "sparse_scored": 84,
     "overall_hit": 0.631,
     "recent_hit": 0.5333,
@@ -50,7 +50,7 @@
   "primary_report": {
     "ledger": "/home/runner/work/FADE_PROJECT/FADE_PROJECT/fade/output/primary_outcomes.jsonl",
     "track_id": null,
-    "total_logged": 910,
+    "total_logged": 912,
     "total_scored": 84,
     "pending": 0,
     "overall_hit_rate": 0.631,
@@ -135,7 +135,7 @@
   "eth_candidate_report": {
     "ledger": "fade/output/eth_candidate_outcomes.jsonl",
     "track_id": "eth_low_vr_minhold12",
-    "total_logged": 456,
+    "total_logged": 457,
     "pre_fix_next_bar_only": {
       "n": 1,
       "note": "pre-fix, next-bar metric only \u2014 excluded from n=100 hold-cycle criterion",
@@ -207,7 +207,7 @@
   "ultra_report": {
     "ledger": "fade/output/ultra_primary_outcomes.jsonl",
     "track_id": "ultra_cross_elite_v1",
-    "total_logged": 319,
+    "total_logged": 320,
     "total_scored": 0,
     "pending": 0,
     "overall_hit_rate": null,
