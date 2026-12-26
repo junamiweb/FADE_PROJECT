@@ -914,3 +914,5 @@
 {"asset": "eth_1h", "bar_ts": "2026-12-26 05:00:00+00:00", "logged_at": "2026-12-26T05:10:20.700673+00:00", "primary_status": "no_signal", "reason": "sparse_abstain (tier=streak3, need high/strong/elite)", "sparse_mode": true, "outcome": null, "active_conviction_tier": "streak3"}
 {"asset": "btc_1h", "bar_ts": "2026-12-26 12:00:00+00:00", "logged_at": "2026-12-26T12:42:38.022620+00:00", "primary_status": "no_signal", "reason": "sparse_abstain", "sparse_mode": true, "outcome": null}
 {"asset": "eth_1h", "bar_ts": "2026-12-26 12:00:00+00:00", "logged_at": "2026-12-26T12:42:43.072767+00:00", "primary_status": "no_signal", "reason": "sparse_abstain", "sparse_mode": true, "outcome": null}
+{"asset": "btc_1h", "bar_ts": "2026-12-26 17:00:00+00:00", "logged_at": "2026-12-26T17:58:47.554126+00:00", "primary_status": "no_signal", "reason": "sparse_abstain", "sparse_mode": true, "outcome": null}
+{"asset": "eth_1h", "bar_ts": "2026-12-26 17:00:00+00:00", "logged_at": "2026-12-26T17:58:50.548730+00:00", "primary_status": "no_signal", "reason": "sparse_abstain", "sparse_mode": true, "outcome": null}
